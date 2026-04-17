@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravi Gupta | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { 
+            --main: #0f172a; 
+            --blue: #38bdf8; 
+            --dark-blue: #0284c7;
+            --light: #f8fafc; 
+            --gray: #64748b;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background: var(--light); color: var(--main); line-height: 1.6; }
+        
+        /* Layout */
+        header { background: linear-gradient(135deg, var(--main), #1e293b); color: white; padding: 4rem 1rem; text-align: center; border-bottom: 4px solid var(--blue); }
+        .container { max-width: 900px; margin: auto; padding: 2rem; }
+        section { margin-bottom: 2.5rem; background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: transform 0.2s ease; }
+        section:hover { transform: translateY(-2px); }
+        
+        /* Typography & Components */
+        .hero-title { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        .hero-subtitle { font-size: 1.2rem; color: var(--blue); margin-bottom: 1.5rem; }
+        .contact-bar { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; font-size: 0.9rem; }
+        .contact-bar a, .contact-bar span { color: #e2e8f0; text-decoration: none; display: flex; align-items: center; gap: 5px; transition: color 0.2s; }
+        .contact-bar a:hover { color: var(--blue); }
+        
+        h2 { border-left: 4px solid var(--blue); padding-left: 12px; margin-bottom: 1.5rem; font-size: 1.5rem; color: var(--main); }
+        h3 { margin-bottom: 1rem; color: var(--dark-blue); font-size: 1.1rem; }
+        
+        /* Skills section */
+        .skills-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+        .skill-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+        .pill { background: #e0f2fe; color: #0369a1; padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; border: 1px solid #bae6fd; }
+        
+        /* Projects section */
+        .project-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+        .project-card { border: 1px solid #e2e8f0; padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--dark-blue); }
+        .project-card h4 { font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--main); }
+        .project-card p { font-size: 0.95rem; color: var(--gray); margin-bottom: 1rem; }
+        .project-tech { display: flex; gap: 8px; flex-wrap: wrap; }
+        .tech-tag { background: #f1f5f9; color: var(--gray); font-size: 0.75rem; padding: 4px 8px; border-radius: 4px; }
+        
+        /* Education */
+        .edu-item { margin-bottom: 1.5rem; position: relative; padding-left: 1.5rem; border-left: 2px solid #cbd5e1; }
+        .edu-item::before { content: ''; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--blue); }
+        .edu-item strong { display: block; font-size: 1.1rem; }
+        .edu-date { color: var(--gray); font-size: 0.9rem; }
+        
+        footer { text-align: center; padding: 2rem; background: var(--main); color: var(--gray); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="hero-title">Ravi Gupta</h1>
+        <p class="hero-subtitle">Data Science | Cloud Computing & ML Specialist</p>
+        <div class="contact-bar">
+            <a href="mailto:raviguptaji775309@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+            <a href="https://github.com/Ravigupta9565/Ravi-gupta" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/ravi-gupta-462652337/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <span><i class="fas fa-phone"></i> +91 9565586227</span>
+            <span><i class="fas fa-map-marker-alt"></i> Basti, UP</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="summary">
+            <h2>Professional Profile</h2>
+            <p>I’m a Computer Science & Engineering student at B.B.D. University, specializing in Cloud Computing and Machine Learning. An aspiring Data Scientist skilled in Python and SQL, I build scalable data pipelines and predictive models. I’m a logical thinker and fast learner, seeking an entry-level opportunity to apply my analytical skills to solve real-world problems.</p>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title">Key Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming</h3>
+                    <div class="skill-pills">
+                        <span class="pill">Python</span>
+                        <span class="pill">SQL (MySQL)</span>
+                        <span class="pill">C Programming</span>
+                        <span class="pill">Java</span>
+                        <span class="pill">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Data Science & ML</h3>
+                    <div class="skill-pills">
+                        <span class="pill">Pandas</span>
+                        <span class="pill">NumPy</span>
+                        <span class="pill">Matplotlib</span>
+                        <span class="pill">Seaborn</span>
+                        <span class="pill">Scikit-Learn</span>
+                        <span class="pill">Data Visualization</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Data Science Projects</h2>
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <h4>Customer Churn Prediction</h4>
+                    <p>Developed a machine learning model to predict customer churn rates using historical data. Cleaned and preprocessed a dataset of 10k+ rows, conducted Exploratory Data Analysis (EDA), and deployed a Random Forest Classifier.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Scikit-Learn</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">Seaborn</span>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <h4>Sales Data Analysis Pipeline</h4>
+                    <p>Designed a SQL-based data pipeline to aggregate monthly sales data. Extracted insights using complex queries, joins, and window functions to identify top-performing regions and optimize inventory allocation.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Database Design</span>
+                        <span class="tech-tag">Data Analysis</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="edu-item">
+                <strong>B.Tech in Computer Science and Engineering</strong>
+                <div class="edu-date">Babu Banarasi Das University, Lucknow | 2024 – Present</div>
+            </div>
+            <div class="edu-item">
+                <strong>Higher Secondary Education</strong>
+                <div class="edu-date">J.N.D.P. School | 2021 – 2023</div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Ravi Gupta | Created for Data Science & Cloud Computing Roles</p>
+    </footer>
+
+</body>
+</html>
